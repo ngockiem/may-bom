@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #14211D;
+  --color-on-primary: #FFFFFF;
+  --color-canvas: #F6F5F2;
+  --color-on-canvas: #14211D;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #14211D;
+  --color-surface-subtle: #F3F2EE;
+  --color-on-surface-subtle: #14211D;
+  --color-surface-warm: #DDD6CC;
+  --color-on-surface-warm: #14211D;
+  --color-ink: #14211D;
+  --color-on-ink: #FFFFFF;
+  --color-ink-muted: #53615C;
+  --color-accent: #1E5B3A;
+  --color-on-accent: #FFFFFF;
+  --color-accent-hover: #115131;
+  --color-divider: #E5E2DC;
+  --color-outline-strong: #3C4A45;
+
+  --font-display: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-headline: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-title: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-body: var(--font-inter), "Inter", sans-serif;
+  --font-label: var(--font-inter), "Inter", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 40px;
+  --spacing-section-lg: 64px;
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 54px;
+  --text-display-lg--letter-spacing: -1px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.6px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 38px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 24px;
+  --text-headline-lg-mobile--line-height: 30px;
+  --text-headline-lg-mobile--letter-spacing: -0.4px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.3px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: -0.1px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--font-weight: 500;
+}
+
+html {
+  scrollbar-color: #c7c3ba #f6f5f2;
+  scrollbar-width: thin;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background-color: #F6F5F2;
+  color: #14211D;
+  overflow-x: clip;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F5F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CCC7BD;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9B958B;
+}
+
+/* Hide scrollbars cleanly for horizontal pill strips on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Demo Notice Bar (NK làm web) */
+.demo-notice {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-family: var(--font-be-vietnam-pro), "Be Vietnam Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  width: 100%;
+  position: relative;
+  z-index: 40;
+}
+
+.demo-notice-inner {
+  width: 92%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 9px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  text-align: center;
+}
+
+.demo-notice-logo {
+  width: 42px;
+  height: auto;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+.demo-notice strong {
+  font-weight: 700;
+}
+
+.demo-notice a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 150ms ease;
+}
+
+.demo-notice a:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 480px) {
+  .demo-notice-inner {
+    padding: 8px 4px;
+    font-size: 12px;
+    gap: 8px;
+    flex-wrap: nowrap;
+    text-align: left;
+  }
+
+  .demo-notice-logo {
+    width: 30px;
+  }
+}
+
+/* Seamless Brand Marquee */
+@keyframes brand-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-brand-marquee {
+  display: flex;
+  width: max-content;
+  animation: brand-marquee 28s linear infinite;
+}
+
+.marquee-wrap:hover .animate-brand-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-brand-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
