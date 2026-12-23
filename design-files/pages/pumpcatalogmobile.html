@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PumpCatalogMobile — Tân Điền</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <link rel="icon" type="image/png" href="../../images/favicon.png">
+  <link rel="apple-touch-icon" href="../../images/favicon.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#14211D',
+        'on-primary': '#FFFFFF',
+        'canvas': '#F6F5F2',
+        'on-canvas': '#14211D',
+        'surface': '#FFFFFF',
+        'on-surface': '#14211D',
+        'surface-subtle': '#F3F2EE',
+        'on-surface-subtle': '#14211D',
+        'surface-warm': '#DDD6CC',
+        'on-surface-warm': '#14211D',
+        'ink': '#14211D',
+        'on-ink': '#FFFFFF',
+        'ink-muted': '#53615C',
+        'accent': '#1E5B3A',
+        'on-accent': '#FFFFFF',
+        'accent-hover': '#115131',
+        'divider': '#E5E2DC',
+        'outline-strong': '#3C4A45',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.0px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'border-shift': '150ms',
+        'image-zoom': '240ms',
+      },
+      transitionDelay: {
+        'border-shift': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'border-shift': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body id="top" class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-canvas" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Clean Mobile Header -->
+    <header class="sticky top-0 z-30 w-full bg-surface border-b border-divider">
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <a href="../landing-mobile/LandingMobile.html" class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-9 h-9 rounded-lg bg-surface-subtle border border-divider flex items-center justify-center shrink-0">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 7.5H17.5V11H12.5V24.5H9V11H4V7.5Z" fill="#14211D"></path>
+              <path d="M15.5 11.5H20.5C25.2 11.5 28 14.2 28 18C28 21.8 25.2 24.5 20.5 24.5H15.5V11.5ZM19 14.8V21.2H20.4C23.1 21.2 24.4 19.9 24.4 18C24.4 16.1 23.1 14.8 20.4 14.8H19Z" fill="#1E5B3A"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-[16px] leading-tight font-bold text-ink tracking-tight">TÂN ĐIỀN</span>
+            <span class="font-label text-[11px] leading-tight text-ink-muted truncate">Máy bơm nông nghiệp</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <a href="tel:0908410000" class="inline-flex items-center gap-1 bg-primary text-on-primary px-gutter-sm py-1.5 rounded-full font-label text-[12px] tabular-nums">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+            <span>0908 410 000</span>
+          </a>
+          <button type="button" id="mobile-menu-open" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu-panel" class="w-9 h-9 rounded-lg bg-surface-subtle border border-divider flex items-center justify-center text-ink">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Page Header -->
+      <section class="flex flex-col gap-1">
+        <h1 class="font-display text-[22px] leading-[1.24] font-bold text-ink">Danh sách máy bơm tại cửa hàng</h1>
+        <p class="font-body text-[13px] leading-[1.45] text-ink-muted">12 dòng máy chủ lực, chọn công suất trực tiếp trên thẻ và chạy thử tại tiệm.</p>
+      </section>
+
+      <!-- Compact Mobile Filter Bar -->
+      <section class="bg-surface border border-divider rounded-xl p-gutter-sm flex flex-col gap-gutter-sm">
+        <div class="relative">
+          <span class="material-symbols-outlined text-[18px] text-ink-muted absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input id="m-search" type="text" placeholder="Tìm mã máy hoặc nhu cầu..." class="w-full h-10 bg-surface-subtle border border-divider rounded-lg pl-9 pr-3 text-[13px] text-ink placeholder:text-ink-muted focus:outline-none focus:border-outline-strong">
+        </div>
+
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5" id="m-cat-pills">
+          <button type="button" data-cat="all" class="m-cat-pill shrink-0 px-3 py-1.5 rounded-full bg-primary text-on-primary font-label text-[12px]">Tất cả (12)</button>
+          <button type="button" data-cat="gieng-khoan" class="m-cat-pill shrink-0 px-3 py-1.5 rounded-full bg-surface-subtle border border-divider text-ink font-label text-[12px]">Giếng khoan</button>
+          <button type="button" data-cat="tuoi-vuon" class="m-cat-pill shrink-0 px-3 py-1.5 rounded-full bg-surface-subtle border border-divider text-ink font-label text-[12px]">Tưới vườn</button>
+          <button type="button" data-cat="thoat-lu" class="m-cat-pill shrink-0 px-3 py-1.5 rounded-full bg-surface-subtle border border-divider text-ink font-label text-[12px]">Thoát lũ</button>
+          <button type="button" data-cat="tu-dien" class="m-cat-pill shrink-0 px-3 py-1.5 rounded-full bg-surface-subtle border border-divider text-ink font-label text-[12px]">Tủ điện</button>
+        </div>
+      </section>
+
+      <!-- 2-Column Mobile Product Grid -->
+      <section id="m-catalog-grid" class="grid grid-cols-2 gap-gutter-sm"></section>
+
+    </main>
+
+    <!-- Business Info Footer -->
+    <footer class="w-full bg-surface border-t border-divider px-gutter-md py-gutter-lg flex flex-col gap-gutter-xs mt-gutter-md">
+      <span class="font-title text-[14px] font-semibold text-ink tabular-nums">Công ty TNHH Thương mại Tân Điền · MST: 3703128495</span>
+      <span class="font-body text-[12px] text-ink">Địa chỉ mới: 248 Quốc lộ 13, P. Dĩ An, TP. Hồ Chí Minh</span>
+      <span class="font-label text-[11px] text-ink-muted">Địa chỉ cũ: 248 Quốc lộ 13, P. Tân Đông Hiệp, TP. Dĩ An, Bình Dương</span>
+      <span class="font-label text-[11px] text-ink tabular-nums pt-1">Hotline / Zalo: 0908 410 000 · lienhe@nklamweb.com</span>
+      <span class="font-label text-[11px] text-ink-muted tabular-nums">07:30 – 18:00 (T2 – CN) · © 2026 TÂN ĐIỀN</span>
+    </footer>
+
+  </div>
+
+  <!-- Smooth Slide-Over Mobile Menu -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 z-40 bg-primary/35 opacity-0 pointer-events-none transition-opacity duration-300 ease-out" aria-hidden="true"></div>
+  <aside id="mobile-menu-panel" aria-label="Menu điều hướng di động" class="fixed top-0 right-0 bottom-0 z-50 w-[300px] max-w-[85vw] bg-surface border-l border-divider translate-x-full transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex flex-col justify-between p-gutter-md">
+    <div class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between pb-gutter-sm border-b border-divider">
+        <div class="flex items-center gap-gutter-xs">
+          <div class="w-8 h-8 rounded-lg bg-surface-subtle border border-divider flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 7.5H17.5V11H12.5V24.5H9V11H4V7.5Z" fill="#14211D"></path>
+              <path d="M15.5 11.5H20.5C25.2 11.5 28 14.2 28 18C28 21.8 25.2 24.5 20.5 24.5H15.5V11.5ZM19 14.8V21.2H20.4C23.1 21.2 24.4 19.9 24.4 18C24.4 16.1 23.1 14.8 20.4 14.8H19Z" fill="#1E5B3A"></path>
+            </svg>
+          </div>
+          <span class="font-headline text-[15px] font-bold text-ink">TÂN ĐIỀN</span>
+        </div>
+        <button type="button" id="mobile-menu-close" aria-label="Đóng menu" class="w-8 h-8 rounded-lg bg-surface-subtle border border-divider flex items-center justify-center text-ink">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-gutter-xs">
+        <a href="../landing-mobile/LandingMobile.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded-lg border border-transparent hover:bg-surface-subtle text-ink-muted hover:text-ink font-label text-[14px] transition-colors duration-200">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+          <span>Trang chủ</span>
+        </a>
+        <a href="PumpCatalogMobile.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded-lg bg-surface-subtle border border-divider text-ink font-label text-[14px] font-semibold">
+          <span class="material-symbols-outlined text-[18px] text-accent" aria-hidden="true">inventory_2</span>
+          <span>Danh sách máy</span>
+        </a>
+        <a href="../store-info-mobile/StoreInfoMobile.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded-lg border border-transparent hover:bg-surface-subtle text-ink-muted hover:text-ink font-label text-[14px] transition-colors duration-200">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+          <span>Cửa hàng &amp; Bảo hành</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="bg-surface-subtle border border-divider rounded-xl p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-title text-[13px] font-semibold text-ink">248 Quốc lộ 13, P. Dĩ An</span>
+        <span class="font-label text-[11px] text-ink-muted">Mở cửa: 07:30 – 18:00 (T2 – CN)</span>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-xs">
+        <a href="tel:0908410000" class="inline-flex items-center justify-center gap-1 bg-primary text-on-primary py-2 rounded-full font-label text-[12px]">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">call</span>
+          <span>Gọi ngay</span>
+        </a>
+        <a href="https://zalo.me/0908410000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 bg-accent text-on-accent py-2 rounded-full font-label text-[12px]">
+          <span>Nhắn Zalo</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Floating Zalo & Page Top Stack -->
+  <div class="fixed bottom-5 right-4 z-30 flex flex-col items-center gap-2">
+    <a href="https://zalo.me/0908410000" target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo 0908 410 000" class="w-10 h-10 rounded-full bg-accent text-on-accent hover:bg-primary border border-outline-strong/20 flex items-center justify-center transition-colors duration-200">
+      <span class="font-headline text-[10px] font-bold">Zalo</span>
+    </a>
+    <button type="button" id="page-top-btn" aria-label="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: &#39;smooth&#39; })" class="w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-accent border border-outline-strong/20 flex items-center justify-center transition-colors duration-200">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_upward</span>
+    </button>
+  </div>
+
+  <script data-stitch-original-script="7d979c115743ffd8===../../images/pump_submersible_4in.jpg|||d8f56114a0c290f2===../../images/pump_centrifugal_orchard.jpg|||3abc93685684180d===../../images/pump_flood_drainage.jpg|||85027c24c113963c===../../images/pump_high_head_drip.jpg|||c4719b1acb6f3844===../../images/pump_self_priming.jpg|||df4a7eb3ccb50f21===../../images/pump_control_copper.jpg|||7d979c115743ffd8===../../images/pump_submersible_4in.jpg|||3abc93685684180d===../../images/pump_flood_drainage.jpg">
+    (function () {
+      const ITEMS = [
+        { cat: 'gieng-khoan', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCtB1abHY1HkCH2-au_byUByt4NYl1LV0TG-G8O_e8wdeUY6aPAMjSl_6I-nIuVPmVGzqKXN6itCI0_F3jgMYe5iVj5FswFp_SrhksmOJTloR5SQGNIejxaPgpcfwKK_DjsTEzhQs1CuCehofeUPP1D3XzV3WPImMt2l9GOKYppPEZ_bmWssP6ApTCJUzBa3PxHmqvcrkY4NBzlMorZw6O8BjEH3lxQcpY0attf0bQNZqVc4Kqv-Xrb3QHVSZOv', name: 'Bơm chìm inox TD-402S', spec: '2.0 HP · 68 m · 14 m³/h', price: '5.950.000đ' },
+        { cat: 'tuoi-vuon', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCEiuGxjODZwHLB0wg8jBLdKuM2sTUnnYCC5ymcbBVCkMiU5VVuyuehl9M_GhL03zJ6ze4NnNUdIx5sjFClybFdY9nI6tb0KTqJINNBQ7GHGbNj8oGbXFMEtZEyTgaU_gT6Z3WH8LmB2MH0XyscLtqt3KJSRyKDAd1ETb9Wc4qHy2hkkroqKjNgpxKAjSoK7dTK1WnDqBb0o1sXTIdWJrpn-mRkka1v0LiOYrj_gtMGaydLg2kNQ72ZyVoQ5GJaaKD9eg', name: 'Ly tâm gang TD-200C', spec: '3.0 HP · 34 m · 38 m³/h', price: '6.400.000đ' },
+        { cat: 'thoat-lu', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAE_9RmORIotVD4YKKcZTcca3PM-sHIxT2EnLCBRMDpCUH2HXjZ4_7CGh1nRUp87-1kQcVoyjDyzXfsHxJnn_1byVjCUe_krcFPyXl78Zm7kYLrbHxVzBa5Ed9SLDenxHWbStACcZFOxUE8J1ODf3fBeiWQfIVjAgGCAKMzJZ4-ElxbcnT7xI3Tqt-3KX2uJV5Clkwd4es971o8ITXj5kzFwT90Eqkfq-M_P9gLkyvnTuJGv7DgRakkAWI7crA', name: 'Thoát lũ TD-550F', spec: '7.5 HP · 14 m · 115 m³/h', price: '11.800.000đ' },
+        { cat: 'tuoi-vuon', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDvHs4-mZ9HPqqNLko4iRpH31oF8A0Ip0WbYI4uNUJn1bDNoKzgG_CI1aVjqSw-TuEe196oc4qIysXfA826yAVQ8u82nXNfNFNV3SYyJ-lrQOPdImRVwwtFf20w5iM-NrDRy78zlKiIMSBkasS19L_QV5Bky6Pnh8mGOIXDrOR9mmdHKOzWAUS24n1K7fRM1bj1NkCL2hq6Bc4pyTmPpLnUfu7VRg0ALXd_m-7d7AO5RcVOsmBOInr9ihoYYBA', name: 'Đa tầng cánh TD-300M', spec: '4.0 HP · 54 m · 26 m³/h', price: '8.250.000đ' },
+        { cat: 'tuoi-vuon', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDoG_r7HTzYpUa4jN-M_rXo236tLqF0RfjvREMCdfEsI0n8hMeHCc0UWfokN9d3T0zfHgMKce-68FjATf9ZV3JMlziSn69iMOWWH7_P-QGTg6mmcC8d24vSqFDT5NrXUsceC2QXtu1gycxt98Xi6b2xeF1TCWvNNOiwvNND7vMroWvbH-bwe_P2fXpVHMBsnyJ7kUjPvk1WAhdK6KbDbPkm-nlkBDm4kJNkEXI_LmWom1VCWBBidfKbz-RB', name: 'Tự mồi TD-150P', spec: '1.5 HP · Hút 9 m · 28 m³/h', price: '4.350.000đ' },
+        { cat: 'tu-dien', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAFgGXBYSw6adK5WA9wouMuXs8vdmMDMnUASkjNv-EzKC6RQeCcf_DYfzJEWC1OF3gzu7WNStRt9yP42AspuG7bljhT8lKqN56wULu2iipZu0Hlez5TUms-JyeucBZLwtSSEDt0pJSgsNPaWKiKDFwTQ_PIDMkYoclI_msYD0UBDuqItJXv-bv4wkEMj6HDlXBGiFSuvwF-OvQnejpdPFjM7q8x8W7kzI018LEHBNi-1sfbF3zChxyhNNSWeOE', name: 'Tủ mất pha TD-CB380', spec: '3 – 15 HP · Chuẩn IP55', price: '2.150.000đ' },
+        { cat: 'gieng-khoan', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCtB1abHY1HkCH2-au_byUByt4NYl1LV0TG-G8O_e8wdeUY6aPAMjSl_6I-nIuVPmVGzqKXN6itCI0_F3jgMYe5iVj5FswFp_SrhksmOJTloR5SQGNIejxaPgpcfwKK_DjsTEzhQs1CuCehofeUPP1D3XzV3WPImMt2l9GOKYppPEZ_bmWssP6ApTCJUzBa3PxHmqvcrkY4NBzlMorZw6O8BjEH3lxQcpY0attf0bQNZqVc4Kqv-Xrb3QHVSZOv', name: 'Hỏa tiễn 6 inch TD-605S', spec: '5.5 HP · 108 m · 32 m³/h', price: '12.600.000đ' },
+        { cat: 'thoat-lu', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAE_9RmORIotVD4YKKcZTcca3PM-sHIxT2EnLCBRMDpCUH2HXjZ4_7CGh1nRUp87-1kQcVoyjDyzXfsHxJnn_1byVjCUe_krcFPyXl78Zm7kYLrbHxVzBa5Ed9SLDenxHWbStACcZFOxUE8J1ODf3fBeiWQfIVjAgGCAKMzJZ4-ElxbcnT7xI3Tqt-3KX2uJV5Clkwd4es971o8ITXj5kzFwT90Eqkfq-M_P9gLkyvnTuJGv7DgRakkAWI7crA', name: 'Lưu lượng lớn TD-800F', spec: '10 HP · 12 m · 150 m³/h', price: '15.400.000đ' }
+      ];
+
+      const grid = document.getElementById('m-catalog-grid');
+      const searchInput = document.getElementById('m-search');
+      const pills = document.querySelectorAll('.m-cat-pill');
+      let currentCat = 'all';
+
+      function render() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const list = ITEMS.filter(i => (currentCat === 'all' || i.cat === currentCat) && (!q || i.name.toLowerCase().includes(q) || i.spec.toLowerCase().includes(q)));
+        grid.innerHTML = list.map(i => `
+          <article class="bg-surface rounded-lg border border-divider p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+            <a href="../pump-detail-mobile/PumpDetailMobile.html" class="bg-surface-subtle rounded-md aspect-[4/3] overflow-hidden block">
+              <img src="${i.img}" alt="${i.name}" class="w-full h-full object-cover" />
+            </a>
+            <div class="flex flex-col gap-0.5">
+              <h2 class="font-title text-[14px] leading-snug font-semibold text-ink">${i.name}</h2>
+              <p class="font-label text-[11px] text-ink-muted tabular-nums">${i.spec}</p>
+            </div>
+            <div class="flex flex-col gap-1.5 pt-1.5 border-t border-divider">
+              <span class="font-title text-[14px] font-semibold text-ink tabular-nums">${i.price}</span>
+              <a href="../pump-detail-mobile/PumpDetailMobile.html" class="w-full text-center bg-accent text-on-accent py-1.5 px-2 rounded-full font-label text-[12px]">Chi tiết</a>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      pills.forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentCat = btn.dataset.cat;
+          pills.forEach(b => {
+            const active = b.dataset.cat === currentCat;
+            b.className = `m-cat-pill shrink-0 px-3 py-1.5 rounded-full font-label text-[12px] ${active ? 'bg-primary text-on-primary' : 'bg-surface-subtle border border-divider text-ink'}`;
+          });
+          render();
+        });
+      });
+
+      searchInput.addEventListener('input', render);
+      render();
+
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const backdrop = document.getElementById('mobile-menu-backdrop');
+      const panel = document.getElementById('mobile-menu-panel');
+      function setOpen(isOpen) {
+        openBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        backdrop.classList.toggle('opacity-0', !isOpen);
+        backdrop.classList.toggle('pointer-events-none', !isOpen);
+        panel.classList.toggle('translate-x-full', !isOpen);
+        panel.classList.toggle('translate-x-0', isOpen);
+      }
+      openBtn.addEventListener('click', () => setOpen(true));
+      closeBtn.addEventListener('click', () => setOpen(false));
+      backdrop.addEventListener('click', () => setOpen(false));
+    })();
+  </script>
+
+
+</body></html>
